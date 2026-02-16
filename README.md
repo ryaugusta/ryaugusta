@@ -6,9 +6,9 @@
 
 You can primarily find me: 
   - 💫 Enhancing the developer experience
-  - 🤖 Creating cool & innovative `DevOps` solutions
-  - 💪 Expanding my knowledge in languages like JavaScript & Go
-  - 🌱 Messin' around with Svelte
+  - 🚀 Creating cool & innovative solutions
+  - 🌱 Expanding my knowledge in languages like JavaScript & Go
+  - 👀 Finding new ways to feed my creativity
 
 #### @ryaugusta
 <!--
