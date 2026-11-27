@@ -7,7 +7,7 @@
 You can primarily find me: 
   - 💫 Enhancing the developer experience
   - 🚀 Creating cool & innovative solutions
-  - 🌱 Expanding my knowledge in languages like JavaScript & Go
+  - 🌱 Expanding my knowledge and always learning
   - 👀 Finding new ways to feed my creativity
 
 #### @ryaugusta
